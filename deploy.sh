@@ -61,6 +61,7 @@ fi
 
 # 获取仓库名称建议
 REPO_NAME="social-hub"
+GITHUB_USER="guxiangjun2026"
 read -p "请输入 GitHub 仓库名称 [${REPO_NAME}]: " INPUT_REPO
 REPO_NAME=${INPUT_REPO:-$REPO_NAME}
 
@@ -78,8 +79,11 @@ else
     git push -u origin master
 fi
 
-# 获取 GitHub 用户名
-GITHUB_USER=$(gh api user | jq -r '.login')
+# 确认 GitHub 用户名
+echo -e "${YELLOW}正在获取 GitHub 用户名...${NC}"
+CURRENT_USER=$(gh api user 2>/dev/null | jq -r '.login' 2>/dev/null || echo "$GITHUB_USER")
+GITHUB_USER=${CURRENT_USER:-$GITHUB_USER}
+
 echo ""
 echo -e "${BLUE}=========================================${NC}"
 echo -e "${GREEN}  代码已成功推送到 GitHub！${NC}"

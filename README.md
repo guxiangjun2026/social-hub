@@ -91,7 +91,26 @@ npm run build
 部署完成后，你的网站将在以下地址可访问:
 
 ```
-https://YOUR_USERNAME.github.io/social-hub/
+https://guxiangjun2026.github.io/social-hub/
+```
+
+---
+
+## 🚀 快速部署 (guxiangjun2026)
+
+### 一键命令
+
+在你的本地项目目录运行:
+
+```bash
+# 1. 登录 GitHub
+gh auth login
+
+# 2. 创建仓库并推送
+gh repo create social-hub --public --source=. --push
+
+# 3. 启用 GitHub Pages
+# 访问: https://github.com/guxiangjun2026/social-hub/settings/pages
 ```
 
 ## 📁 项目结构

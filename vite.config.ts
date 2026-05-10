@@ -5,7 +5,7 @@ import { traeBadgePlugin } from 'vite-plugin-trae-solo-badge';
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: './',  // 为 GitHub Pages 设置相对路径
+  base: '/social-hub/',  // 为 GitHub Pages 设置正确的基础路径
   build: {
     sourcemap: 'hidden',
     outDir: 'dist',
