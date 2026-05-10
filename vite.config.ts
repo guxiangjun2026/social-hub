@@ -5,8 +5,12 @@ import { traeBadgePlugin } from 'vite-plugin-trae-solo-badge';
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: './',  // 为 GitHub Pages 设置相对路径
   build: {
     sourcemap: 'hidden',
+    outDir: 'dist',
+    assetsDir: 'assets',
+    emptyOutDir: true,
   },
   plugins: [
     react({
